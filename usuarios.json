@@ -1,0 +1,14 @@
+[
+  {
+    "nombre": "vicente manuel",
+    "email": "vicente@gmail.com",
+    "passwordHash": "$2b$10$H5rzb/fboOPKJFPsBMrwJOs60/JA2vovSHHenToDIHfglwT4J0Goq",
+    "role": "Supercampeon"
+  },
+  {
+    "nombre": "macarena",
+    "email": "macarena@gmail.com",
+    "passwordHash": "$2b$10$afXAfPRmFULRD38KIK83N.ySFHbOXqfdPb0K3hfkbSMtUuXLyUBOa",
+    "role": "user"
+  }
+]

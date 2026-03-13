@@ -1,0 +1,207 @@
+/* styles.css */
+body {
+  background-color: #0f1117;
+  color: #e0e0e0;
+  font-family: 'Courier New', monospace;
+}
+
+.navbar {
+  background-color: #1a1d27 !important;
+  border-bottom: 1px solid #2e3250;
+}
+
+.card {
+  background-color: #1a1d27;
+  border: 1px solid #2e3250;
+  border-radius: 12px;
+}
+
+.btn-primary {
+  background-color: #4f6ef7;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #3a56d4;
+}
+
+/* Visualizador JWT */
+.jwt-part {
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 0.8rem;
+  word-break: break-all;
+}
+
+.jwt-header {
+  background-color: #2a1f3d;
+  border-left: 4px solid #a855f7;
+}
+
+.jwt-payload {
+  background-color: #1f2d3d;
+  border-left: 4px solid #3b82f6;
+}
+
+.jwt-signature {
+  background-color: #1f3d2a;
+  border-left: 4px solid #22c55e;
+}
+
+.jwt-label {
+  font-size: 0.7rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.alert-academic {
+  background-color: #1f2d3d;
+  border: 1px solid #3b82f6;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+/* Forzar texto claro en toda la app */
+body,
+p,
+label,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+small {
+  color: #e0e0e0 !important;
+}
+
+.text-muted {
+  color: #8899aa !important;
+}
+
+input.form-control {
+  color: #e0e0e0 !important;
+  background-color: #1a1d27 !important;
+  border-color: #2e3250 !important;
+}
+
+input.form-control::placeholder {
+  color: #556070 !important;
+}
+
+/* Visualizador JWT - texto claro */
+.jwt-part,
+.jwt-part * {
+  color: #e0e0e0 !important;
+}
+
+.jwt-label {
+  color: #ffffff !important;
+}
+
+.jwt-header .jwt-label {
+  color: #a855f7 !important;
+}
+.jwt-payload .jwt-label {
+  color: #3b82f6 !important;
+}
+.jwt-signature .jwt-label {
+  color: #22c55e !important;
+}
+
+.alert-academic,
+.alert-academic * {
+  color: #e0e0e0 !important;
+}
+
+.alert-academic .text-muted {
+  color: #8899aa !important;
+}
+
+/* Footer */
+.footer {
+  background-color: #1a1d27;
+  border-top: 1px solid #2e3250;
+  margin-top: 60px;
+}
+
+/* Badges de tecnologías */
+.badge-tech {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-node {
+  background-color: #1a3d1a;
+  color: #4ade80;
+  border: 1px solid #22c55e;
+}
+.badge-express {
+  background-color: #2a2a2a;
+  color: #e0e0e0;
+  border: 1px solid #555;
+}
+.badge-js {
+  background-color: #3d3500;
+  color: #facc15;
+  border: 1px solid #eab308;
+}
+.badge-bootstrap {
+  background-color: #2d1a4a;
+  color: #c084fc;
+  border: 1px solid #a855f7;
+}
+.badge-jwt {
+  background-color: #1a2d4a;
+  color: #60a5fa;
+  border: 1px solid #3b82f6;
+}
+.badge-bcrypt {
+  background-color: #3d1a1a;
+  color: #f87171;
+  border: 1px solid #ef4444;
+}
+
+/* Alerts de Bootstrap */
+.alert-success {
+  background-color: #1a3d1a !important;
+  border-color: #22c55e !important;
+  color: #4ade80 !important;
+}
+
+.alert-success * {
+  color: #4ade80 !important;
+}
+
+.alert-warning {
+  background-color: #3d3500 !important;
+  border-color: #eab308 !important;
+  color: #facc15 !important;
+}
+
+.alert-warning * {
+  color: #facc15 !important;
+}
+
+.alert-danger {
+  background-color: #3d1a1a !important;
+  border-color: #ef4444 !important;
+  color: #f87171 !important;
+}
+
+.alert-danger * {
+  color: #f87171 !important;
+}
+
+.alert-secondary {
+  background-color: #1a1d27 !important;
+  border-color: #2e3250 !important;
+  color: #8899aa !important;
+}
